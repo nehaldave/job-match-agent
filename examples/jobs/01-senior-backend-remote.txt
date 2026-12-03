@@ -1,0 +1,20 @@
+Senior Backend Engineer (Node.js)
+Company: Brightlane Logistics
+Location: Remote (India)
+
+We are a fully remote team building shipment tracking APIs used by thousands of merchants.
+
+What you'll do
+- Design and build REST APIs in Node.js and TypeScript
+- Own PostgreSQL schemas and query performance
+- Break our monolith into microservices
+- Write tests with Jest and ship through CI/CD
+
+Requirements
+- 5+ years of backend experience
+- Strong Node.js, TypeScript and PostgreSQL
+- Experience with Docker and AWS
+
+Nice to have
+- Redis, Kafka
+- Kubernetes

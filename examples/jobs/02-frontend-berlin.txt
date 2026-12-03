@@ -1,0 +1,14 @@
+Frontend Engineer, React
+Company: Kiezware GmbH
+Location: Berlin, Germany (hybrid)
+
+Kiezware builds booking software for neighbourhood gyms. Visa sponsorship available.
+
+Requirements
+- 3+ years with React and TypeScript
+- Next.js in production
+- Comfortable writing component tests
+
+Bonus
+- GraphQL
+- Experience with design systems

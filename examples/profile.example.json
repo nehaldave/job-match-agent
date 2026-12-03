@@ -1,0 +1,32 @@
+{
+  "name": "Alex Example",
+  "headline": "Full-Stack Software Engineer",
+  "totalYears": 7,
+  "location": "Pune",
+  "openTo": ["remote", "Pune", "Bengaluru", "Germany"],
+  "skills": {
+    "TypeScript": 6,
+    "JavaScript": 7,
+    "Node.js": 7,
+    "Express": 5,
+    "REST APIs": 6,
+    "React": 5,
+    "Next.js": 3,
+    "PostgreSQL": 5,
+    "MongoDB": 4,
+    "Redis": 3,
+    "Docker": 4,
+    "CI/CD": 4,
+    "AWS": 4,
+    "Microservices": 3,
+    "Jest": 4,
+    "Agile": 6
+  },
+  "achievements": [
+    "Cut p95 API latency by 40% by adding Redis caching and rewriting slow PostgreSQL queries",
+    "Led the migration of a monolith checkout flow to three Node.js services with zero downtime",
+    "Mentored four junior engineers and introduced code review guidelines"
+  ],
+  "links": ["https://github.com/example"],
+  "minSalary": { "amount": 2500000, "currency": "INR" }
+}

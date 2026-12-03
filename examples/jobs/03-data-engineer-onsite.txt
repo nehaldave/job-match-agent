@@ -1,0 +1,12 @@
+Lead Data Engineer
+Company: Northwind Analytics
+Location: Chennai (on-site)
+
+Requirements
+- 10+ years in data engineering
+- Python, Kafka and Spark pipelines at scale
+- Java or Go for streaming services
+- GCP
+
+Nice to have
+- Kubernetes, Terraform
