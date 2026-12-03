@@ -1,0 +1,32 @@
+{
+  "name": "job-match-agent",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Match a candidate profile against job descriptions with Claude: fit scores, skill gaps, and grounded cover notes that never invent experience.",
+  "license": "MIT",
+  "author": "Nehal Dave",
+  "engines": {
+    "node": ">=20"
+  },
+  "bin": {
+    "job-match": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc --noEmit",
+    "test": "jest",
+    "test:coverage": "jest --coverage",
+    "demo": "npm run build && node dist/cli.js --profile examples/profile.example.json --jobs examples/jobs --out examples/report.md --offline"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.16.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "@types/node": "^22.20.7",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.4.15",
+    "typescript": "^5.9.3"
+  }
+}
